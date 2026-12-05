@@ -1,0 +1,18 @@
+- [x] Adapt shared navigation, spacing, typography, and touch targets for mobile.
+- [x] Adapt gallery, home, events, and forms to narrow screens.
+- [x] Verify mobile navigation, filters, forms, theme switching, and desktop layout.
+- [x] Replace the broken gallery image service with project-hosted activity photos.
+- [x] Verify all gallery images load on desktop and mobile in every category.
+- [x] Strengthen the shared visual system, navigation, page headers, and reusable cards.
+- [x] Polish every page while preserving routes, content, filtering, forms, and theme behavior.
+- [x] Clean up repeated markup, inaccessible controls, placeholder links, and misleading form messages.
+- [x] Run tests and verify desktop, mobile, dark mode, filters, and forms in the browser.
+- [x] Add a public interest form and AI-powered recommendations based only on the club catalog.
+- [x] Add a polished recommendations page, navigation entry, loading, errors, and activity links.
+- [x] Test input validation, recommendation parsing, the live AI flow, mobile, and dark mode.
+- [x] Remove comments from editable source and use natural project-owned names without breaking managed integrations.
+- [x] Normalize and validate user input consistently, with regression tests.
+- [x] Verify pages, forms, formatting, and tests after cleanup.
+- [ ] Connect Firebase and enforce the approved custom login attempt limit — waiting for Firebase configuration and a real login flow.
+- [x] Save changes to the project repository.
+- [ ] Deliver to the user's GitHub — requires the user's Git sync connection; agent cannot inspect or configure it.
